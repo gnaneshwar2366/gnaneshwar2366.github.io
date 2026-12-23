@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marri Gnaneshwar Subramanyam — Game Designer</title>
+<meta name="description" content="Play seven games and explore Marri Gnaneshwar Subramanyam’s work in systems, level design and gameplay programming.">
+<meta name="author" content="Marri Gnaneshwar Subramanyam">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Marri Gnaneshwar Subramanyam — Game Designer">
+<meta property="og:description" content="Play seven games, watch trailers and explore the design decisions behind each project.">
+<meta name="theme-color" content="#09090d">
+<link rel="icon" href="mark.svg"><link rel="preload" href="media/anton.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="media/bullet.jpg" as="image"><link rel="stylesheet" href="style.css">
+<script src="main.js" defer></script>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0" aria-hidden="true">
+<symbol id="play" viewBox="0 0 24 24"><path d="M5 3Q5 1 7 2L21 11Q22 12 21 13L7 22Q5 23 5 21Z" stroke="none" fill="currentColor"/></symbol>
+<symbol id="pause" viewBox="0 0 24 24"><path d="M6 4h4v16H6zm8 0h4v16h-4z" fill="currentColor" stroke="none"/></symbol>
+<symbol id="pad" viewBox="0 0 24 24"><path d="M7 5H17Q21 5 22.8 17Q23 22 17 17L15 15H9L7 17Q1 22 1.2 17Q3 5 7 5Z"/><path d="M5 10.5H10M7.5 8v5M15 11h.2M18 9h.2" stroke-linecap="round"/></symbol>
+<symbol id="download" viewBox="0 0 24 24"><path d="M12 2v13m-5-5 5 5 5-5M3 15v5h18v-5"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="M4 4L20 20M20 4 4 20"/></symbol>
+<symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M16 5V3H3V16H5"/></symbol>
+</svg>
+<header><a class="logo" href="#home" aria-label="MGS home">MGS<i></i></a>
+<nav aria-label="Main"><a href="#home" aria-current="page">Home</a><a href="#games">Games</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+<a class="cv" download href="Marri-Gnaneshwar-Subramanyam-Game-Designer.pdf"><svg><use href="#download"/></svg>Résumé</a></header>
+<main>
+<section id="home">
+<div class="stage" aria-hidden="true"><video loop playsinline muted id="film" poster="media/bullet.jpg"></video></div>
+<div class="intro">
+<p class="eyebrow"><i></i>Marri Gnaneshwar Subramanyam</p>
+<h1>Game<br><span>Designer</span></h1>
+<p class="disciplines">Systems design <b>/</b> Level design <b>/</b> Gameplay programming</p>
+<div class="actions"><button class="primary" id="show"><svg><use href="#play"/></svg>Watch showreel</button><a class="outline" href="#games"><svg><use href="#pad"/></svg>Explore games</a></div>
+</div>
+<div class="deck">
+<div id="thumbs" role="group" aria-label="Choose a cinematic"></div>
+<div id="playing"><button id="current" aria-live="polite"><small>Now showing</small><strong>One Last Bullet</strong></button>
+<button class="round" id="toggle" aria-label="Pause cinematic"><svg><use href="#pause"/></svg></button></div>
+</div></section>
+<section id="games" class="region"><h2>Selected <span>games</span></h2>
+<div id="grid"></div>
+<h3 class="more">Puzzle games</h3><div id="list"></div></section>
+<section id="about" class="region"><div><h2>About <span>me</span></h2>
+<p class="bio">I’m Marri Gnaneshwar Subramanyam, a game designer based in India. I like starting with one rule. What happens when two thieves share a rope, or a shooter only gets one bullet?</p>
+<p>I build prototypes, watch where players get stuck and use solvers to check the difficulty of my puzzles. My work also includes writing character arcs and story bibles for Team CGC.</p>
+<div class="docs"><h3>Design documents</h3><a target="_blank" rel="noopener" href="https://docs.google.com/document/d/1Q4gf-npUckktide-sxsOmiPPElkKA67O/edit?usp=sharing&ouid=110812549627760725913&rtpof=true&sd=true">Warriors Arena</a><a target="_blank" rel="noopener" href="https://docs.google.com/document/d/1lWIHicYtJrVGLuqe8rqn2Q0EuZk06t7H/edit">Poké War TCG</a></div>
+</div><div class="experience">
+<div><small>Experience</small><h3>Lead Writer</h3><p>Team CGC · Remote</p><h3>Software Developer Intern, Team Lead</h3><p>Purple Technologies · Jun – Aug 2025</p></div>
+<div><small>Education</small><h3>SRM University AP</h3><p>B.Tech in Computer Science and Engineering<br>AI and Machine Learning · Expected 2027</p></div>
+<div><small>Tools and languages</small><p>Unity, Three.js, Blender, Git, JavaScript, C#, Python, C++</p></div>
+</div></section>
+<footer class="region" id="contact"><h2>Get in <span>touch</span></h2>
+<div class="address"><a href="mailto:marrignaneshwar2366@gmail.com">marrignaneshwar2366@gmail.com</a><button class="round" id="copyemail" aria-label="Copy email"><svg><use href="#copy"/></svg></button><output></output></div>
+<div class="foot"><a class="logo" href="#home" aria-label="MGS home">MGS<i></i></a><a href="https://mgs0047.itch.io/" target="_blank" rel="noopener">itch.io</a><a href="https://github.com/gnaneshwar2366" target="_blank" rel="noopener">GitHub</a><a download href="Marri-Gnaneshwar-Subramanyam-Game-Designer.pdf">Résumé</a></div></footer>
+</main>
+<dialog id="viewer" aria-labelledby="title"><div class="bar"><h3 id="title"></h3><button autofocus class="round" aria-label="Close"><svg><use href="#close"/></svg></button></div><div id="content"></div></dialog>
+</body></html>
